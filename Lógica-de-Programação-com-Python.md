@@ -1,1 +1,0 @@
-Conteúdo sobre lógica de programação com Python.
